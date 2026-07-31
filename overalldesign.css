@@ -1,0 +1,111 @@
+body {
+    background-color: rgb(132, 0, 255);
+    border-radius: 10px;
+    border: black;
+}
+
+h1 {
+    text-align: center;
+    text-shadow: burlywood;
+    display: block;
+    margin-top: 0%;
+}
+
+h4 {
+    text-align: center;
+    text-shadow: burlywood;
+    display: block;
+}
+
+h2 {
+    text-align: center;
+}
+
+#veh11 {
+    text-align: center;
+}
+
+#veh22 {
+    text-align: center;
+    color: violet;
+}
+
+#veh111 {
+    text-align: center;
+}
+
+#veh222 {
+    text-align: center;
+    color: violet;
+}
+
+#veh2 {
+    text-align: center;
+    color: violet;
+}
+
+#index {
+    transform: translateX(100px);
+    align-items: center;
+    width: 230px;
+    background-color: rgb(239, 223, 230);
+    border-radius: 5px;
+    border-style: none;
+}
+
+#index:hover {
+    background-color: green;
+}
+
+.text {
+    background-color: rgb(207, 217, 217);
+    border-style: groove;
+    border-radius: 5px;
+    border-color: black;
+    height: 25px;
+    display: block;
+    margin: 0 auto;
+    width: 230px;
+    text-decoration: none;
+}
+
+#text:hover {
+    background-color: rgb(190, 173, 179);
+}
+
+.btn {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.bts:hover {
+    background-color: green;
+}
+
+.no {
+    text-decoration: none;
+    color: black;
+}
+
+form {
+    background-color: rgba(62, 69, 117, 0.085);
+    margin-top: 5%;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-bottom: 50;
+    height: 100px;
+    border-radius: 10px;
+    border: black;
+    border-width: 220px;
+}
+
+fieldset {
+    height: 350px;
+}
+
+#cs {
+    text-decoration-color: green;
+}
